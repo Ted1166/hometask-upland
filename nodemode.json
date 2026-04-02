@@ -1,0 +1,6 @@
+{
+  "watch": ["*.js", "config", "controllers", "middleware", "models", "routes", "services", "utils"],
+  "ext": "js",
+  "ignore": ["blockchain.json", "src/**", "build/**", "node_modules/**"],
+  "delay": 0
+}

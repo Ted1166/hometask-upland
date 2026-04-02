@@ -19,7 +19,7 @@ const StatsPanel = ({ stats, onMine }) => {
         
         <div className="stat-item">
           <div className="stat-label">Pending Transactions</div>
-          <div className="stat-value">{stats.pendingTransactions}</div>
+          <div className="stat-value">{stats.pendingCount}</div>
         </div>
         
         <div className="stat-item">
